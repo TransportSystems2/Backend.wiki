@@ -1,0 +1,1 @@
+Полезные теги для оформления документации swagger https://docs.microsoft.com/ru-ru/dotnet/csharp/programming-guide/xmldoc/recommended-tags-for-documentation-comments
