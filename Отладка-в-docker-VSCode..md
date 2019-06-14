@@ -1,3 +1,5 @@
+Для отладки в докере, необходимо указать путь до папки с нугет пакетами: `/usr/local/share/dotnet/sdk/NuGetFallbackFolder`
+
 To attach process debuging ts.api from VSCode.
 
 Launch.json:
